@@ -1,2 +1,5 @@
-"€¢â®à: ’ «¨¯®¢ ‚ ¤¨¬" 
+"ï¿½ï¿½ï¿½ï¿½: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½" 
 New information added in conflict2 branch
+"ï¿½ï¿½ï¿½ï¿½: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½" 
+Master branch update in author.md
+
