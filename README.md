@@ -4,4 +4,3 @@ This is awesome project.
 [Author](https://github.com/talipovvs)
 ## Some new section here
 ## Conflict
-## Another section added directly in master
